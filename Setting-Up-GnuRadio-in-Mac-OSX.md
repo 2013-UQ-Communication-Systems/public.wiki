@@ -1,8 +1,8 @@
 These instructions work on the latest Mac OS X Mavericks (2014-03-26).
 
   1. Install XCode (it is in the Mac App Store), then run the following on the command line: `xcode-select --install`
-  2. Install [XQuartz](http://www.xquartz.macosforge.org)
-  3. Install [MacPorts](www.macports.org)
+  2. Install [XQuartz](http://xquartz.macosforge.org)
+  3. Install [MacPorts](http://www.macports.org)
   4. Install GNU Radio, with UHD support, GRC (the Companion), the WX and QT GUIs (just in case):
 `sudo port install gnuradio`
 
