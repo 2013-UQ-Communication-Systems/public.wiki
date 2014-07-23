@@ -45,7 +45,7 @@ Next, we modify the forecast function. As we have _samples_per_bit_ input sample
 
 Now the work function, replace <+ITYPE*> with float, and <+OTYPE*>  with unsigned char.
 
-Also, we can now add our code. Also, here is a side by side comparison of the MATLAB code that was provided for the introductory assignment and the new C++ code: [DemodM2 inside MATLAB and C++](DemodM2-Comparison). The "work" function is actually really similar. The biggest difference is all the decorator functions which let you use this block as part of a larger system.
+Also, we can now add our code. Also, here is a side by side comparison of the MATLAB code that was provided for the introductory assignment in 2013 and the new C++ code: [DemodM2 inside MATLAB and C++](DemodM2-Comparison). The "work" function is actually really similar. The biggest difference is all the decorator functions which let you use this block as part of a larger system.
 
 I also recommend looking at the end result:
 [demodm2_impl.cc](https://github.com/UQ-Communication-Systems/util/blob/master/gnuradio/gr-uqcoms/lib/demodm2_impl.cc) in gnuradio/gr-uqcoms/lib/demodm2_impl.cc
