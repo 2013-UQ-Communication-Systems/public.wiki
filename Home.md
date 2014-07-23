@@ -47,7 +47,7 @@ GnuRadio is a set of tools which is for communication signal processing. It feat
 Some of the things we will be doing in class this semester will require your own blocks.
 * [Guide to developing your own blocks in Gnuradio](wiki/Developing-your-own-blocks)
 
-# General Processing and Figure Output
+# General Hints
 
 In this subject you should avoid "screenshots" as a way of adding figures to your assignments. Where possible vector graphics should be used. In MATLAB this is easy by using the "File > Save Figure" menu, but a little more difficult elsewhere.
 
