@@ -40,7 +40,7 @@ GnuRadio is a set of tools which is for communication signal processing. It feat
 
 * Windows - Although there are some reports of getting GnuRadio working in Windows, it seems quite difficult.
 * [Linux](Setting-Up-GnuRadio-in-Linux)
-* [Mac OSX](Setting-Up-GnuRadio-in-Mac-OSX) (seems the outstanding issues have been fixed, and this is now reasonably simply possible).
+* [Mac OSX](Setting-Up-GnuRadio-in-Mac-OSX)
 
 # Developing blocks for GnuRadio
 
