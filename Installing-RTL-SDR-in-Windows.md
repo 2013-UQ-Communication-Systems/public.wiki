@@ -2,8 +2,8 @@
 
 ## Steps to install
 
- 1. Get the Autoinstaller: [here](http://sdrsharp.com/downloads/sdr-install.zip).
- 2. Run `install.bat` after extracting
+ 1. Download the [Windows SDR Software Package](https://airspy.com/?ddownload=3130) from AirSpy's site.
+ 2. Run `install-rtlsdr.bat` after extracting.
  3. After plugging in the USB tuner, open "`zadig`" to configure the USB tuner.
 
 ![RTLSDR Driver Windows](https://raw.githubusercontent.com/UQ-Communication-Systems/public/master/howto/howto-rtlsdr-usb-driver-windows.jpg)
